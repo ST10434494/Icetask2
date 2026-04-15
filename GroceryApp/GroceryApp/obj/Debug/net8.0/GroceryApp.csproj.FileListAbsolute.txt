@@ -1,0 +1,14 @@
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\bin\Debug\net8.0\GroceryApp.exe
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\bin\Debug\net8.0\GroceryApp.deps.json
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\bin\Debug\net8.0\GroceryApp.runtimeconfig.json
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\bin\Debug\net8.0\GroceryApp.dll
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\bin\Debug\net8.0\GroceryApp.pdb
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\obj\Debug\net8.0\GroceryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\obj\Debug\net8.0\GroceryApp.AssemblyInfoInputs.cache
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\obj\Debug\net8.0\GroceryApp.AssemblyInfo.cs
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\obj\Debug\net8.0\GroceryApp.csproj.CoreCompileInputs.cache
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\obj\Debug\net8.0\GroceryApp.dll
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\obj\Debug\net8.0\refint\GroceryApp.dll
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\obj\Debug\net8.0\GroceryApp.pdb
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\obj\Debug\net8.0\GroceryApp.genruntimeconfig.cache
+C:\Users\Tevz\Desktop\Rams Assignments\PROG6221\IceTask2\GroceryApp\GroceryApp\obj\Debug\net8.0\ref\GroceryApp.dll
